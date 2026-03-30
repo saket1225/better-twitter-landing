@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Better Twitter - Take back your feed</title>
+  <meta name="description" content="AI-powered tweet filtering and focus mode for X/Twitter. Hide the noise, keep the signal. Free Chrome extension.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function(){var t=localStorage.getItem('theme');if(t){document.documentElement.setAttribute('data-theme',t)}else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:light)').matches){document.documentElement.setAttribute('data-theme','light')}else{document.documentElement.setAttribute('data-theme','dark')}})();
+  </script>
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <span class="nav-logo">Better Twitter</span>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☀</button>
+      <a href="#install" class="nav-cta">Add to Chrome</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content reveal">
+      <p class="hero-eyebrow">Chrome Extension</p>
+      <h1 class="hero-headline">Your feed<br>is broken.<br><span class="hero-accent">Fix it.</span></h1>
+      <p class="hero-sub">AI-powered tweet filtering and focus mode for X/Twitter.<br>Two features. Zero noise.</p>
+      <div class="hero-ctas">
+        <a href="#install" class="btn btn-primary">Add to Chrome - Free</a>
+        <a href="#features" class="btn btn-ghost">See how it works</a>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="popup-mock">
+        <div class="pm-header">
+          <span class="pm-title">Better Twitter</span>
+          <span class="pm-stats"><strong>142</strong> filtered</span>
+        </div>
+        <div class="pm-section">
+          <div class="pm-row"><span>Focus mode</span><div class="pm-toggle on"><div class="pm-knob"></div></div></div>
+          <div class="pm-row"><span>AI filter</span><div class="pm-toggle on"><div class="pm-knob"></div></div></div>
+        </div>
+        <div class="pm-section">
+          <div class="pm-input">sk-&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;<span class="pm-dot"></span></div>
+        </div>
+        <div class="pm-section">
+          <div class="pm-rules-head"><span>Hide topics</span><span class="pm-count">10</span></div>
+          <div class="pm-pills">
+            <span class="pm-pill">memes</span>
+            <span class="pm-pill">shitposts</span>
+            <span class="pm-pill">engagement bait</span>
+          </div>
+        </div>
+        <div class="pm-section">
+          <div class="pm-rules-head"><span>Keep topics</span><span class="pm-count">10</span></div>
+          <div class="pm-pills">
+            <span class="pm-pill keep">tech news</span>
+            <span class="pm-pill keep">geopolitics</span>
+            <span class="pm-pill keep">startups</span>
+          </div>
+        </div>
+        <div class="pm-footer">Made by Saket Gupta</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="proof">
+    <p class="proof-quote reveal">"I stopped doomscrolling. My timeline actually has signal now."</p>
+  </section>
+
+  <section class="features" id="features">
+    <div class="feature">
+      <div class="feature-text reveal">
+        <span class="feature-num">01</span>
+        <h2 class="feature-headline">Write tweets,<br>not reactions.</h2>
+        <p class="feature-desc">Focus Mode expands the compose box to fill your entire viewport. No timeline underneath pulling your attention. No trending topics. Just you and a blank canvas.</p>
+        <p class="feature-desc-alt">Toggle it on. Write something worth posting. Toggle it off.</p>
+      </div>
+      <div class="feature-visual reveal">
+        <div class="focus-mock">
+          <div class="fm-bar"><span class="fm-dots"><i></i><i></i><i></i></span><span class="fm-url">x.com/home</span></div>
+          <div class="fm-body">
+            <div class="fm-avatar"></div>
+            <div class="fm-placeholder">What's happening?</div>
+          </div>
+          <div class="fm-bottom"><div class="fm-icons"><i></i><i></i><i></i><i></i></div><span class="fm-post">Post</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature feature-reverse">
+      <div class="feature-visual reveal">
+        <div class="filter-mock">
+          <div class="tweet-mock tweet-keep">
+            <div class="tm-header"><div class="tm-avatar"></div><div><strong>@naval</strong> <span class="tm-time">2h</span></div></div>
+            <p class="tm-body">The most important skill for getting rich is becoming a perpetual learner.</p>
+            <div class="tm-badge keep">KEEP - startups</div>
+          </div>
+          <div class="tweet-mock tweet-hidden">
+            <div class="tm-hidden-bar">
+              <span>Hidden: engagement bait</span>
+              <span class="tm-show">Show</span>
+            </div>
+          </div>
+          <div class="tweet-mock tweet-keep">
+            <div class="tm-header"><div class="tm-avatar"></div><div><strong>@Reuters</strong> <span class="tm-time">1h</span></div></div>
+            <p class="tm-body">Breaking: EU proposes new framework for AI regulation in financial markets.</p>
+            <div class="tm-badge keep">KEEP - geopolitics</div>
+          </div>
+        </div>
+      </div>
+      <div class="feature-text reveal">
+        <span class="feature-num">02</span>
+        <h2 class="feature-headline">Kill the noise.<br>Keep the signal.</h2>
+        <p class="feature-desc">Powered by Google Gemini. Every tweet gets classified in real-time. Memes, shitposts, engagement bait - gone. News, tech, geopolitics - kept.</p>
+        <p class="feature-desc-alt">Fully customizable rules. You tell it what matters. The AI enforces it. You see exactly why each tweet was hidden.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <div class="how-header reveal">
+      <span class="section-label">How It Works</span>
+      <h2 class="section-headline">Three steps. Sixty seconds.</h2>
+    </div>
+    <div class="how-steps">
+      <div class="how-step reveal">
+        <span class="step-num">01</span>
+        <h3 class="step-title">Install</h3>
+        <p class="step-desc">Add the extension from the Chrome Web Store. One click.</p>
+      </div>
+      <div class="how-step reveal">
+        <span class="step-num">02</span>
+        <h3 class="step-title">Configure</h3>
+        <p class="step-desc">Add your Gemini API key (free tier works). Set your hide/keep rules.</p>
+      </div>
+      <div class="how-step reveal">
+        <span class="step-num">03</span>
+        <h3 class="step-title">Browse</h3>
+        <p class="step-desc">Open Twitter. Your timeline is yours again.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="install" id="install">
+    <div class="install-content reveal">
+      <h2 class="install-headline">Stop scrolling.<br>Start thinking.</h2>
+      <p class="install-sub">Free. Open source. No data collection. No accounts.</p>
+      <a href="#" class="btn btn-primary btn-large">Add to Chrome - Free</a>
+      <p class="install-note">Works with Chrome, Brave, Arc, and Edge.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-brand">Better Twitter</span>
+      <span class="footer-credit">Made by <a href="https://x.com/saikiaat" target="_blank" rel="noopener">Saket Gupta</a></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
